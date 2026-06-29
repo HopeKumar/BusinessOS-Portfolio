@@ -1,0 +1,17 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: BusinessOS Portfolio API
+  data:
+    mongodb:
+      uri: ${MONGODB_URI:mongodb://localhost:27017/businessos}
+
+app:
+  jwt:
+    secret: ${JWT_SECRET:457a4176472f75457a4176472f75457a4176472f75457a4176472f75457a4176}
+    expiration-ms: 86400000 # 24 hours
+  admin:
+    default-username: ${ADMIN_USERNAME:admin}
+    default-password: ${ADMIN_PASSWORD:admin123}
